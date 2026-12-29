@@ -1,0 +1,10 @@
+name = "shop-mall"
+pages_build_output_dir = "public"
+compatibility_date = "2026-10-01"
+
+# 쇼핑몰 전용 D1 (고객 Cloudflare 계정). 테이블은 모두 shop_ 로 시작.
+[[d1_databases]]
+binding = "DB"
+database_name = "shop-mall"
+database_id = "da615eed-9c64-4cad-b062-3cda34e15e56"
+migrations_dir = "migrations"

@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>HERKS FIT 헉스핏 — 데일리 패션몰 (쇼핑몰 샘플)</title>
+<meta name="description" content="매일 입는 데일리룩 4,900원부터. 회원 검색·관심 상품을 분석한 추천 태그와 맞춤 추천, 장바구니, 쿠폰·적립금, 토스페이먼츠 결제, 배송 조회까지 갖춘 herks 쇼핑몰 제작 샘플입니다.">
+<meta name="theme-color" content="#f7f4ef">
+<meta property="og:type" content="website">
+<meta property="og:title" content="HERKS FIT 헉스핏 — 데일리 패션몰 (쇼핑몰 샘플)">
+<meta property="og:description" content="검색 분석 추천 태그 · 장바구니 · 쿠폰 · 토스 결제 · 배송 조회까지 — herks 쇼핑몰 제작 샘플">
+<meta property="og:image" content="https://shop-mall-y41.pages.dev/assets/img/og.jpg">
+<link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Montserrat:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="/assets/css/style.css?v=20261229b">
+<script type="module" src="/assets/js/app.js?v=20261229b"></script>
+</head>
+<body>
+<a class="skip" href="#view">본문 바로가기</a>
+<div class="ticker" aria-label="안내"><div class="ticker__track"><span>FREE SHIPPING OVER ₩50,000</span><span>신규가입 3,000원 쿠폰 + 1,000P</span><span>NEW SEASON · WINTER 2026</span><span>평일 14시 전 주문 오늘 출발</span><span>FREE SHIPPING OVER ₩50,000</span><span>신규가입 3,000원 쿠폰 + 1,000P</span><span>NEW SEASON · WINTER 2026</span><span>평일 14시 전 주문 오늘 출발</span></div></div>
+<header class="hd" id="hd">
+  <div class="wrap hd__row">
+    <button class="icon-btn hd__menu" type="button" data-catmenu aria-label="카테고리"></button>
+    <a href="#/" class="logo" aria-label="HERKS FIT 홈"><b>HERKS</b><span>FIT</span><em>daily wear</em></a>
+    <form class="hd__search" id="searchForm" role="search" autocomplete="off">
+      <input id="q" name="q" type="search" placeholder="오늘은 뭐 입지? 후드티, 와이드 데님…" aria-label="상품 검색" enterkeyhint="search">
+      <button type="submit" class="hd__searchbtn" aria-label="검색"></button>
+      <div class="sp" id="searchPanel" hidden></div>
+    </form>
+    <nav class="hd__icons">
+      <button class="icon-btn show-sm" type="button" data-opensearch aria-label="검색"></button>
+      <a class="icon-btn hide-sm" href="#/my/wish" aria-label="찜" data-i="heart"></a>
+      <a class="icon-btn" href="#/cart" aria-label="장바구니" data-i="bag"><span class="dot-badge" id="cartBadge" hidden></span></a>
+      <a class="icon-btn hide-sm" href="#/my" aria-label="마이페이지" data-i="user"></a>
+    </nav>
+  </div>
+  <nav class="wrap gnb" id="gnb" aria-label="카테고리"></nav>
+</header>
+
+<main id="view" tabindex="-1"></main>
+
+<footer class="ft" id="ft"></footer>
+
+<nav class="tabbar" id="tabbar" aria-label="하단 메뉴">
+  <a href="#/" data-tab="home"><i data-i="home"></i>홈</a>
+  <a href="#/category" data-tab="category"><i data-i="grid"></i>카테고리</a>
+  <a href="#/foryou" data-tab="foryou"><i data-i="spark"></i>추천</a>
+  <a href="#/my/wish" data-tab="wish"><i data-i="heart"></i>찜</a>
+  <a href="#/my" data-tab="my"><i data-i="user"></i>마이</a>
+</nav>
+<script type="module" src="/assets/js/totop.js"></script>
+</body>
+</html>

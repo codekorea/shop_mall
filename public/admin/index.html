@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>관리자 — HERKS FIT</title>
+<link rel="icon" href="/assets/img/favicon.svg">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+:root{--ink:#111;--mute:#8a8a8e;--line:#e6e6e9;--soft:#f5f5f6;--accent:#ff4d2e;--blue:#2f6bff;--green:#12a150}
+*{box-sizing:border-box}body{margin:0;font-family:"Pretendard Variable",system-ui,sans-serif;color:var(--ink);background:#f4f4f6;font-size:14px;word-break:keep-all}
+button,input,select{font:inherit}a{color:inherit}
+.login{max-width:360px;margin:12vh auto;background:#fff;padding:28px;border-radius:16px;box-shadow:0 10px 30px rgba(0,0,0,.06)}
+.login h1{margin:0 0 16px;font-size:20px}
+input,select{height:40px;border:1px solid #d9d9de;border-radius:8px;padding:0 10px;background:#fff}
+.btn{height:40px;padding:0 16px;border-radius:8px;border:1px solid #d9d9de;background:#fff;cursor:pointer;font-weight:600;white-space:nowrap}
+.btn--dark{background:var(--ink);color:#fff;border-color:var(--ink)}
+.btn--sm{height:32px;padding:0 10px;font-size:13px}
+header{background:var(--ink);color:#fff;display:flex;align-items:center;gap:16px;padding:0 20px;height:56px;position:sticky;top:0;z-index:5}
+header b{font-size:17px}header nav{display:flex;gap:4px;overflow-x:auto}
+header nav button{background:none;border:0;color:#aaa;padding:8px 12px;border-radius:8px;cursor:pointer;white-space:nowrap}
+header nav button.on{color:#fff;background:rgba(255,255,255,.12)}
+header .sp{margin-left:auto;display:flex;gap:8px}header a{color:#ccc;font-size:13px}
+main{max-width:1280px;margin:0 auto;padding:20px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin-bottom:16px}
+.card{background:#fff;border-radius:14px;padding:16px}
+.card small{color:var(--mute)}.card b{display:block;font-size:24px;margin-top:4px}
+.panel{background:#fff;border-radius:14px;padding:16px;margin-bottom:16px;overflow:auto}
+.panel h2{font-size:16px;margin:0 0 12px;display:flex;gap:8px;align-items:center}
+.panel h2 small{color:var(--mute);font-weight:400}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:16px}
+table{width:100%;border-collapse:collapse}th,td{padding:9px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{color:var(--mute);font-weight:500;font-size:12px;white-space:nowrap}
+.st{font-size:12px;font-weight:700;padding:3px 8px;border-radius:10px;background:var(--soft);white-space:nowrap}
+.st-paid,.st-preparing{background:#e9efff;color:var(--blue)}.st-shipping{background:#fff4dd;color:#b06d00}.st-delivered,.st-confirmed{background:#e5f6eb;color:var(--green)}
+.st-canceled,.st-returned,.st-return_req{background:#fdeaea;color:#d33}
+.tools{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+.chart{display:flex;align-items:flex-end;gap:6px;height:160px;padding-top:10px}
+.chart div{flex:1;display:flex;flex-direction:column;align-items:center;gap:4px;font-size:11px;color:var(--mute);height:100%;justify-content:flex-end}
+.chart i{display:block;width:100%;background:linear-gradient(#5c8bff,var(--blue));border-radius:6px 6px 0 0;min-height:2px}
+.bar{display:grid;grid-template-columns:110px 1fr 40px;gap:8px;align-items:center;margin:6px 0}
+.bar i{height:8px;border-radius:4px;background:var(--soft);overflow:hidden;display:block}.bar em{display:block;height:100%;background:var(--accent)}
+.muted{color:var(--mute)}.warn{color:#d33;font-weight:700}
+.items{font-size:12px;color:#555;line-height:1.6}
+.ship{display:flex;gap:4px;flex-wrap:wrap}
+.ship select,.ship input{height:32px;font-size:13px}.ship input{width:130px}
+.stock{display:flex;flex-wrap:wrap;gap:4px}.stock label{display:flex;align-items:center;gap:3px;font-size:12px;background:var(--soft);border-radius:6px;padding:2px 2px 2px 6px}
+.stock input{width:52px;height:28px;font-size:12px;padding:0 4px}.stock input.zero{color:#d33;font-weight:700}
+.off{opacity:.45}
+#toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:#111;color:#fff;padding:10px 16px;border-radius:10px;opacity:0;transition:.2s;pointer-events:none}#toast.on{opacity:1}
+.hint{color:var(--mute);font-size:12px;margin:6px 0 0}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<div id="toast"></div>
+<script type="module" src="/admin/admin.js"></script>
+</body>
+</html>
