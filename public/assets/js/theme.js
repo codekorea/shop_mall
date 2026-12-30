@@ -15,6 +15,13 @@ const apply = (t) => {
   if (meta) meta.content = t === 'dark' ? '#141312' : '#f7f4ef';
   btn.setAttribute('aria-label', t === 'dark' ? '라이트 모드로 전환' : '다크 모드로 전환');
 };
+// 상단 안내 띠: 열 때마다 애니메이션 4종(기본/ease/slide/fade) 중 랜덤
+const ticker = document.querySelector('.ticker');
+if (ticker) {
+  const kinds = ['', 'ticker--ease', 'ticker--slide', 'ticker--fade'];
+  const k = kinds[Math.floor(Math.random() * kinds.length)];
+  if (k) ticker.classList.add(k);
+}
 document.querySelector('.hd__icons').prepend(btn);
 apply(root.dataset.theme === 'dark' ? 'dark' : 'light');
 btn.addEventListener('click', () => {

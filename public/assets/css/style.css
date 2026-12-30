@@ -686,6 +686,24 @@ body{background:var(--bg)}
 .ticker__track{display:flex;gap:56px;white-space:nowrap;animation:tick 38s linear infinite;padding-left:56px}
 .ticker__track span::before{content:"✦";margin-right:56px;opacity:.5}
 @keyframes tick{to{transform:translateX(-50%)}}
+/* 랜덤 적용 변형 (theme.js 가 .ticker 에 클래스 부여) */
+.ticker--ease .ticker__track{animation:tick-ease 46s cubic-bezier(.45,0,.55,1) infinite alternate}
+@keyframes tick-ease{to{transform:translateX(-50%)}}
+.ticker--slide .ticker__track,.ticker--fade .ticker__track{position:relative;width:100%;height:100%;padding-left:0;gap:0;animation:none;justify-content:center}
+.ticker--slide .ticker__track span,.ticker--fade .ticker__track span{position:absolute;top:0;left:0;right:0;height:100%;display:flex;align-items:center;justify-content:center;opacity:0;animation-duration:12s;animation-iteration-count:infinite;animation-fill-mode:both}
+.ticker--slide .ticker__track span::before,.ticker--fade .ticker__track span::before{content:none}
+.ticker--slide .ticker__track span:nth-child(n+5),.ticker--fade .ticker__track span:nth-child(n+5){display:none}
+.ticker--slide .ticker__track span{animation-name:tick-up}
+.ticker--fade .ticker__track span{animation-name:tick-fade}
+.ticker--slide .ticker__track span:nth-child(2),.ticker--fade .ticker__track span:nth-child(2){animation-delay:3s}
+.ticker--slide .ticker__track span:nth-child(3),.ticker--fade .ticker__track span:nth-child(3){animation-delay:6s}
+.ticker--slide .ticker__track span:nth-child(4),.ticker--fade .ticker__track span:nth-child(4){animation-delay:9s}
+@keyframes tick-up{0%{opacity:0;transform:translateY(100%)}3%,22%{opacity:1;transform:translateY(0)}25%,100%{opacity:0;transform:translateY(-100%)}}
+@keyframes tick-fade{0%{opacity:0}4%,21%{opacity:1}25%,100%{opacity:0}}
+@media (prefers-reduced-motion:reduce){
+  .ticker__track,.ticker--ease .ticker__track,.ticker--slide .ticker__track span,.ticker--fade .ticker__track span{animation:none}
+  .ticker--slide .ticker__track span:first-child,.ticker--fade .ticker__track span:first-child{opacity:1}
+}
 .hd{background:rgba(247,244,239,.94);border-bottom-color:var(--line)}
 .logo{flex-direction:row;align-items:baseline;gap:4px;font-family:var(--label);letter-spacing:.06em;font-size:20px}
 .logo b{font-weight:800}
