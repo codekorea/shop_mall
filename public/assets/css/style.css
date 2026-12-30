@@ -861,3 +861,49 @@ body{background:var(--bg)}
   .look__item:nth-child(6){display:none}
   .look__item:nth-child(1) .look__cap b{font-size:34px}
 }
+
+/* 다크 테마 — html[data-theme=dark] */
+html[data-theme=dark]{color-scheme:dark;
+  --bg:#141312;--paper:#1c1b19;--ink:#f1ede6;--ink2:#c9c3b9;--mute:#948d82;--line:#33302c;--soft:#25231f;--accent:#ee6a4c;--accent2:#3a2620;--blue:#7ea2ff}
+html[data-theme=dark] .hd{background:rgba(20,19,18,.94)}
+html[data-theme=dark] .buybar,html[data-theme=dark] .tabbar{background:rgba(20,19,18,.97)}
+html[data-theme=dark] .ticker,html[data-theme=dark] .btn--dark,html[data-theme=dark] .badge--new,html[data-theme=dark] .chip--on,
+html[data-theme=dark] .chip--hot,html[data-theme=dark] .tabs button.is-on,html[data-theme=dark] .seg input:checked+span,
+html[data-theme=dark] .my__menu a.is-on,html[data-theme=dark] .done__ico,html[data-theme=dark] .dot-badge,
+html[data-theme=dark] .ship-bar em{background:var(--ink);color:var(--bg)}
+html[data-theme=dark] .chip--on svg{color:var(--bg)}
+html[data-theme=dark] .btn--dark:hover{background:#fff}
+html[data-theme=dark] .btn--line,html[data-theme=dark] .chip,html[data-theme=dark] .chip--tag,html[data-theme=dark] .qty,html[data-theme=dark] .sp,
+html[data-theme=dark] .filters,html[data-theme=dark] .pd__tabs,html[data-theme=dark] .fy-tag,html[data-theme=dark] .parsed b,
+html[data-theme=dark] .steps i{background:var(--paper)}
+html[data-theme=dark] .chip--on{background:var(--ink)}
+html[data-theme=dark] .btn--line{border-color:var(--line)}
+html[data-theme=dark] .btn--line:hover{background:var(--ink);color:var(--bg)}
+html[data-theme=dark] .hd__search input:focus{background:var(--paper)}
+html[data-theme=dark] .box input:not([type=checkbox]):not([type=radio]),html[data-theme=dark] .box select,html[data-theme=dark] .box textarea,
+html[data-theme=dark] .auth input:not([type=checkbox]),html[data-theme=dark] .coupon-reg input,html[data-theme=dark] .rv-form textarea,
+html[data-theme=dark] .price-form input{background:var(--soft);border-color:var(--line);color:var(--ink)}
+html[data-theme=dark] body.is-searching .hd__search{background:var(--bg)}
+html[data-theme=dark] .card__img,html[data-theme=dark] .olist__img,html[data-theme=dark] .sp__thumb{background:var(--soft)}
+html[data-theme=dark] .card__sold{background:rgba(20,19,18,.65)}
+html[data-theme=dark] .card__rank{background:none;color:var(--ink);text-shadow:0 0 12px rgba(0,0,0,.8)}
+html[data-theme=dark] .interest,html[data-theme=dark] .fy-tags,html[data-theme=dark] .parsed{background:var(--paper)}
+html[data-theme=dark] .card__reason,html[data-theme=dark] .cats__img--new,html[data-theme=dark] .status--paid,html[data-theme=dark] .status--preparing{background:#223052;color:var(--blue)}
+html[data-theme=dark] .band{background:#3b3320;color:var(--ink)}
+html[data-theme=dark] .status--shipping,html[data-theme=dark] .status--waiting{background:#3b3320;color:#e8b04a}
+html[data-theme=dark] .status--delivered,html[data-theme=dark] .status--confirmed{background:#1d3326;color:#4cc27d}
+html[data-theme=dark] .status--canceled,html[data-theme=dark] .status--returned,html[data-theme=dark] .status--return_req{background:#3d2123;color:#f08083}
+html[data-theme=dark] .ship-bar i,html[data-theme=dark] .rv-sum i{background:var(--soft)}
+html[data-theme=dark] .stars{background-image:linear-gradient(90deg,#ffb800 var(--r),#4a4741 var(--r))}
+html[data-theme=dark] .rv-stars span{color:#4a4741}
+html[data-theme=dark] .coupon__val{border-right-color:var(--paper)}
+html[data-theme=dark] .my__head,html[data-theme=dark] .ft{background:#0e0d0c}
+html[data-theme=dark] .reco-cta .btn--dark{background:#fff;color:#111}
+html[data-theme=dark] #toast{background:rgba(241,237,230,.95);color:#141312}
+html[data-theme=dark] #toast a{color:#c4472b}
+html[data-theme=dark] .totop-btn{--totop-bg:rgba(241,237,230,.85);--totop-fg:#141312}
+
+/* 테마 전환 버튼 */
+.theme-btn svg{width:22px;height:22px}
+.theme-btn .i-sun,html[data-theme=dark] .theme-btn .i-moon{display:none}
+html[data-theme=dark] .theme-btn .i-sun{display:block}
